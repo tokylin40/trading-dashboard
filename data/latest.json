@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T06:47:10.133482+00:00",
+  "generated_at": "2026-12-02T04:21:28.436977+00:00",
   "market": {
     "symbol": "BTCUSDT",
-    "last_price": 60384.81,
-    "change_24h_pct": 0.544
+    "last_price": 60130.01,
+    "change_24h_pct": -0.467
   }
 }
